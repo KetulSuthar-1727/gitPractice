@@ -2,3 +2,4 @@ Day-1
 Introduction and the Explorations and installed and setup the Linux.
 
 Day-2
+Till this time i have completed the Linux tutorial
